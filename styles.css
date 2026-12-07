@@ -68,3 +68,12 @@
 .company-attribution .company-contact{display:inline-flex;flex-wrap:wrap;gap:4px;align-items:baseline;}
 .company-attribution .legal-email{color:inherit;text-decoration:underline;text-decoration-color:#86938a;text-underline-offset:3px;overflow-wrap:anywhere;}
 .legal-detail .legal-email{color:#3c6951;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+
+/* V08: Disable reveal animations */
+.reveal {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+}
